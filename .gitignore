@@ -1,0 +1,9 @@
+*.json
+*.csv
+*.log
+.env*
+*.bak
+.DS_Store
+Thumbs.db
+现场数据/
+备份/
